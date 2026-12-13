@@ -454,7 +454,7 @@ DIALOG = """<dialog id="cv-preview" class="cv-dialog" aria-labelledby="cv-previe
 <a class="btn btn-primary" href="/cv/Muhammad-Adil-Resume.pdf" download>Download PDF</a>
 <button type="button" class="close" data-cv-close aria-label="Close"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg></button>
 </div>
-<iframe class="frame" src="/cv/" title="Muhammad Adil Resume"></iframe>
+<iframe class="frame" src="/cv/Muhammad-Adil-Resume.pdf" title="Muhammad Adil Resume"></iframe>
 </dialog>"""
 
 FOOTER = """<footer id="contact" class="contact" data-rail="Contact">
