@@ -323,7 +323,7 @@ window.AR = {
  "Work — Muhammad Adil": "العمل — Muhammad Adil",
  "English, Urdu, native.": "الإنجليزية، الأردية، اللغة الأم.",
  "Intermediate (DAE Electrical), Monopoly Technical College, 2022.": "متوسط ​​(داي الكهربائية)، Monopoly Technical College ، 2022.",
- "Bachelor of Science in Data Science, Virtual University of Pakistan. In progress.": "بكالوريوس العلوم في علوم البيانات، Virtual University of Pakistan. في تَقَدم.",
+ "Bachelor of Science in Data Science, Virtual University of Pakistan.": "بكالوريوس العلوم في علوم البيانات، Virtual University of Pakistan.",
  "Matriculation, Pak German School, 2018.": "شهادة الثانوية العامة، Pak German School ، 2018.",
  "In brief": "باختصار",
  "Negotiating a price inside the chat": "التفاوض على السعر داخل الدردشة",

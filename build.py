@@ -1304,7 +1304,7 @@ def about():
 <div class="wrap prose">
 <h2>Education</h2>
 <ul>
-<li>Bachelor of Science in Data Science, Virtual University of Pakistan. In progress.</li>
+<li>Bachelor of Science in Data Science, Virtual University of Pakistan.</li>
 <li>Intermediate (DAE Electrical), Monopoly Technical College, 2022.</li>
 <li>Matriculation, Pak German School, 2018.</li>
 </ul>

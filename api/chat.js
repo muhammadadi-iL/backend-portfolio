@@ -11,7 +11,7 @@ Experience:
 - Backend Developer, Olive Digital, Karachi, 11/2022 to 08/2023. Joined as a junior and was promoted in March 2023. Stripe and PayPal, REST APIs, code review.
 - Frontend Developer, Waaps Developer, Karachi, 01/2022 to 10/2022, before he moved fully onto the backend.
 
-Education: Bachelor of Science in Data Science, Virtual University of Pakistan, in progress. Intermediate (DAE Electrical), Monopoly Technical College, 2022. Matriculation, Pak German School, 2018. Courses: Laravel, Udemy (Kati Frantz); Node.js, Udemy; Vue.js, Udemy.
+Education: Bachelor of Science in Data Science, Virtual University of Pakistan. Intermediate (DAE Electrical), Monopoly Technical College, 2022. Matriculation, Pak German School, 2018. Courses: Laravel, Udemy (Kati Frantz); Node.js, Udemy; Vue.js, Udemy.
 
 How he works: specification first; tests for the paths that cost money; REST documented in Postman or Swagger; he reviews before it ships. How I ship: a Figma file and a business analysis are cut into small feature packs, then an agent implements each pack under architecture rules that stay fixed. He reviews every change and owns the decisions. When the design and the analysis disagree, the analysis wins. The agent may not invent a business rule that is not in the pack. Msane was the first full project built this way, about seven and a half weeks, one backend developer. On Al-Kout the site says 123 feature packs, three kinds of user, eight cycles, four weeks, about 1,800 test methods. Nothing is merged without his explicit decision.
 
